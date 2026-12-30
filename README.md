@@ -27,6 +27,10 @@ Click the save icon before leaving. Return using the same link, browser and play
 
 ## Play with friends · 好友連線
 
-Open **好友連線 → 建立房間** and share the room link with up to three friends. Guests choose a character and press **加入房間**. Keep the host tab open.
+1. Host · 按 **好友連線 → 建立房間 → 複製房間連結**。Keep this tab open and share the full link privately.
+2. Guest · Open the link, choose a profile and join on **好友房間邀請**. 已在遊戲內？在 **好友連線** 貼上連結，按 **加入房間**。
+3. Check for **2 人在線**. In free roam, guests start near the host. If separated, stop on a street and select **會合** from the player list. 任務或追捕期間請先返回自由探索模式。
 
-每房最多四人。連線期間會分享暱稱、角色、位置和載具。WebRTC 直接連線可能讓對方看到你的 IP 地址，請只與信任的朋友分享房間連結。
+每房最多四人。120 米內可見好友角色和載具。任務、交通和存檔各自獨立。若仍然等候，請雙方重新整理遊戲，重新開房並分享新連結。
+
+Rooms use [itty-sockets](https://ittysockets.com/) over WebSocket. Nicknames, avatars, vehicles and in-game positions are encrypted with the shared room key. Anyone with the link can join. 連結含房間密鑰，請只與信任的朋友分享。網絡須允許連線至 `wss://itty.ws`。
